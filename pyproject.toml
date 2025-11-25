@@ -1,0 +1,17 @@
+[project]
+name = "base16-generator"
+version = "0.1.0"
+description = "base16 theme generator"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Kilian Mio", email = "kilian.mikio@tum.de" }]
+requires-python = ">=3.13"
+dependencies = [
+  "numpy>=1.24.0",
+  "scikit-learn",
+  "pandas>=2.0.0",
+  "scipy>=1.11.0",
+  "matplotlib>=3.7.0",
+  "jupyterlab>=4.0.0",
+  "ipywidgets>=8.0.0",
+]
